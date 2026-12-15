@@ -59,6 +59,15 @@ while True:
     elif choice == "6":
         print("Thank you for using Library Management System!")
         break
+    elif choice == "7":
+    book = input("Enter book name to delete: ")
+
+    if book in books:
+        books.remove(book)
+        print("Book deleted successfully!")
+        
+    else:
+        print("Book not found!")
 
     else:
         print("Invalid choice! Try again.")
