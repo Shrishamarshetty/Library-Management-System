@@ -26,9 +26,13 @@ while True:
         print("Book added successfully!")
 
     elif choice == "2":
-        print("Available Books:")
-        for book in books:
-            print(book)
+    print("Available Books:")
+
+    for book in books:
+        print(book)
+
+    print("Total available books:", len(books))
+
 
     elif choice == "3":
         book = input("Enter book name to search: ")
