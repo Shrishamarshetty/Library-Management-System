@@ -4,8 +4,7 @@
 #View all books
 #Search for a book
 #Borrow a book
-#Return a book
-#Exit
+
 
 books = []
 
